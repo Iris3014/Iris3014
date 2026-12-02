@@ -13,13 +13,6 @@
   src="https://capsule-render.vercel.app/api?type=rect&height=240&section=header&text=SHRUTI%20KAMBLE&font=JetBrains+Mono&fontColor=FFFFFF&fontSize=50&fontAlignY=42&desc=SOFTWARE%20ENGINEER%20%7C%20BACKEND%20DEVELOPMENT%20%7C%205G%20CORE%20%7C%20GENERATIVE%20AI&descColor=39D353&descSize=14&descAlignY=62&animation=fadeIn&color=0:000000,45:071A10,100:0D4429&stroke=39D353&strokeWidth=1"
 />
 
-<br/>
-
-<img
-  alt="Building better systems with code; exploring backend and 5G technologies; turning ideas into working solutions; always learning and building."
-  src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=3000&pause=900&color=39D353&background=000000&center=true&vCenter=true&width=750&lines=%3E+Building+better+systems+with+code;%3E+Exploring+Backend+%26+5G+Technologies;%3E+Turning+ideas+into+working+solutions;%3E+Always+Learning.+Always+Building."
-/>
-
 <br/><br/>
 
 <a href="https://www.linkedin.com/in/shruti-kamble-a01655193/">
@@ -29,17 +22,6 @@
 <a href="https://github.com/Iris3014">
 <img src="https://img.shields.io/badge/GITHUB-0D1117?style=for-the-badge&logo=github&logoColor=39D353" alt="GitHub" />
 </a>
-
-<br/><br/>
-
-<a href="#about-me">ABOUT</a> &nbsp;·&nbsp;
-<a href="#professional-experience">EXPERIENCE</a> &nbsp;·&nbsp;
-<a href="#featured-projects">PROJECTS</a> &nbsp;·&nbsp;
-<a href="#technical-skills">SKILLS</a> &nbsp;·&nbsp;
-<a href="#developer-community-and-open-source">COMMUNITY</a> &nbsp;·&nbsp;
-<a href="#github-statistics">STATS</a>
-
-<br/><br/>
 
 </div>
 
@@ -242,11 +224,11 @@ Participated in **Road to DevFest: Fork, Build & Merge**, hosted at Google Anant
 <div align="center">
 
 <a href="https://github.com/Iris3014">
-<img height="175" alt="Shruti's GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=Iris3014&show_icons=true&hide_border=true&bg_color=000000&title_color=39D353&icon_color=00FF88&text_color=C9D1D9&rank_icon=github" />
+<img width="49%" alt="Shruti's GitHub statistics" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Iris3014&theme=chartreuse_dark" />
 </a>
 
 <a href="https://github.com/Iris3014">
-<img height="175" alt="Most-used languages in Shruti's public repositories" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Iris3014&layout=compact&hide_border=true&bg_color=000000&title_color=39D353&text_color=C9D1D9" />
+<img width="49%" alt="Languages used in Shruti's public repositories" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Iris3014&theme=chartreuse_dark" />
 </a>
 
 </div>
