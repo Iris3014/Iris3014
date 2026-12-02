@@ -4,6 +4,7 @@ on:
   push:
     branches:
       - main
+      - docs/profile-readme-refresh
     paths:
       - "site/**"
       - ".github/workflows/pages.yml"
