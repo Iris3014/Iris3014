@@ -28,12 +28,10 @@
 ## About Me
 
 ```yaml
-name: Shruti Kamble
-role: Software Engineer
-
 professional_focus:
   - Backend Development
   - Golang
+  - Python
   - 4G/5G Core Networks
   - 5G Core Architecture
   - 3GPP Standards
@@ -42,7 +40,6 @@ interests:
   - Generative AI
   - Retrieval-Augmented Generation
   - Open Source
-  - Software Engineering
 
 currently:
   - Exploring backend technologies
