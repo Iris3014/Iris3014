@@ -32,8 +32,6 @@
 
 <br/><br/>
 
-<code> &gt; Welcome to my profile! </code>
-
 </div>
 
 ---
