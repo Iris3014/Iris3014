@@ -32,13 +32,22 @@
 
 <br/><br/>
 
+<a href="#about-me">ABOUT</a> &nbsp;·&nbsp;
+<a href="#professional-experience">EXPERIENCE</a> &nbsp;·&nbsp;
+<a href="#featured-projects">PROJECTS</a> &nbsp;·&nbsp;
+<a href="#technical-skills">SKILLS</a> &nbsp;·&nbsp;
+<a href="#developer-community-and-open-source">COMMUNITY</a> &nbsp;·&nbsp;
+<a href="#github-statistics">STATS</a>
+
+<br/><br/>
+
 </div>
 
 ---
 
 <!-- ABOUT ME -->
 
-## <code><img src="https://img.shields.io/badge/01-00D9A6?style=flat-square" /> ABOUT ME</code>
+## About Me
 
 ```yaml
 name: Shruti Kamble
@@ -75,7 +84,7 @@ I'm also exploring **Generative AI, RAG, and AI-powered applications**.
 
 <!-- PROFESSIONAL EXPERIENCE -->
 
-## <code><img src="https://img.shields.io/badge/02-00D9A6?style=flat-square" /> PROFESSIONAL EXPERIENCE</code>
+## Professional Experience
 
 ### Software Engineer Trainee | Cisco
 
@@ -108,13 +117,9 @@ Worked with the Infrastructure Engineering team in the 4G/5G Core networking dom
 
 <!-- FEATURED PROJECTS -->
 
-## <code><img src="https://img.shields.io/badge/03-00D9A6?style=flat-square" /> FEATURED PROJECTS</code>
+## Featured Projects
 
-<table>
-<tr>
-<td width="100%">
-
-### 01. SHL GenAI Assessment Recommendation Tool
+### 01 · SHL GenAI Assessment Recommendation Tool
 
 An AI-powered assessment recommendation application that helps users identify relevant SHL assessments based on their requirements.
 
@@ -128,50 +133,34 @@ An AI-powered assessment recommendation application that helps users identify re
 <br/>
 
 <a href="https://github.com/Iris3014/SHL-GenAI-Assessment-Recommendation-Tool">
-<img src="https://img.shields.io/badge/VIEW_REPOSITORY-00D9A6?style=for-the-badge&logo=github&logoColor=black" />
+<img src="https://img.shields.io/badge/VIEW_REPOSITORY-0D1117?style=for-the-badge&logo=github&logoColor=39D353" alt="View SHL GenAI Assessment Recommendation Tool repository" />
 </a>
 
-</td>
-</tr>
+---
 
-<tr>
-<td width="100%">
-
-### 02. Food Pairing Application
+### 02 · Food Pairing Application
 
 A food pairing application focused on suggesting complementary food combinations and making food discovery more engaging.
 
 `TECH STACK: DETAILS COMING SOON`
 
-<br/>
-
 `REPOSITORY LINK: COMING SOON`
 
-</td>
-</tr>
+---
 
-<tr>
-<td width="100%">
-
-### 03. Virtual Assistant
+### 03 · Virtual Assistant
 
 An interactive virtual assistant project designed to respond to user requests and provide assistance through conversational interactions.
 
 `TECH STACK: DETAILS COMING SOON`
 
-<br/>
-
 `REPOSITORY LINK: COMING SOON`
-
-</td>
-</tr>
-</table>
 
 ---
 
 <!-- TECHNICAL SKILLS -->
 
-## <code><img src="https://img.shields.io/badge/04-00D9A6?style=flat-square" /> TECHNICAL SKILLS</code>
+## Technical Skills
 
 ### Programming Languages
 
@@ -233,7 +222,7 @@ An interactive virtual assistant project designed to respond to user requests an
 
 <!-- DEVELOPER COMMUNITY -->
 
-## <code><img src="https://img.shields.io/badge/05-00D9A6?style=flat-square" /> DEVELOPER COMMUNITY & OPEN SOURCE</code>
+## Developer Community and Open Source
 
 ### GDG Cloud Bengaluru
 
@@ -248,7 +237,7 @@ Participated in **Road to DevFest: Fork, Build & Merge**, hosted at Google Anant
 
 <!-- GITHUB STATS -->
 
-## <code><img src="https://img.shields.io/badge/06-00D9A6?style=flat-square" /> GITHUB STATISTICS</code>
+## GitHub Statistics
 
 <div align="center">
 
@@ -266,7 +255,7 @@ Participated in **Road to DevFest: Fork, Build & Merge**, hosted at Google Anant
 
 <!-- CONTRIBUTION ACTIVITY -->
 
-## <code><img src="https://img.shields.io/badge/07-00D9A6?style=flat-square" /> CONTRIBUTION ACTIVITY</code>
+## Contribution Activity
 
 <div align="center">
 
