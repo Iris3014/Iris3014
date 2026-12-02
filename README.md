@@ -95,10 +95,10 @@ Worked with the Infrastructure Engineering team in the 4G/5G Core networking dom
 
 <p>
 <img src="https://img.shields.io/badge/GOLANG-00ADD8?style=flat-square&logo=go&logoColor=white" />
-<img src="https://img.shields.io/badge/4G%2F5G_CORE-0D1117?style=flat-square&logoColor=39D353" />
-<img src="https://img.shields.io/badge/SMF-0D1117?style=flat-square&logoColor=39D353" />
-<img src="https://img.shields.io/badge/3GPP-0D1117?style=flat-square&logoColor=39D353" />
-<img src="https://img.shields.io/badge/REST_APIs-0D1117?style=flat-square&logoColor=39D353" />
+<img src="https://img.shields.io/badge/4G%2F5G_CORE-00D9A6?style=flat-square&logoColor=black" />
+<img src="https://img.shields.io/badge/SMF-00D9A6?style=flat-square" />
+<img src="https://img.shields.io/badge/3GPP-00D9A6?style=flat-square" />
+<img src="https://img.shields.io/badge/REST_APIs-00D9A6?style=flat-square" />
 <img src="https://img.shields.io/badge/KUBERNETES-326CE5?style=flat-square&logo=kubernetes&logoColor=white" />
 <img src="https://img.shields.io/badge/GIT-F05032?style=flat-square&logo=git&logoColor=white" />
 <img src="https://img.shields.io/badge/LINUX-FCC624?style=flat-square&logo=linux&logoColor=black" />
@@ -128,7 +128,7 @@ An AI-powered assessment recommendation application that helps users identify re
 <br/>
 
 <a href="https://github.com/Iris3014/SHL-GenAI-Assessment-Recommendation-Tool">
-<img src="https://img.shields.io/badge/VIEW_REPOSITORY-0D1117?style=for-the-badge&logo=github&logoColor=39D353" alt="View project repository" />
+<img src="https://img.shields.io/badge/VIEW_REPOSITORY-00D9A6?style=for-the-badge&logo=github&logoColor=black" />
 </a>
 
 </td>
@@ -186,7 +186,7 @@ An interactive virtual assistant project designed to respond to user requests an
 ### Backend & Web Development
 
 <p>
-<img src="https://img.shields.io/badge/REST_APIs-0D1117?style=flat-square&logoColor=39D353" />
+<img src="https://img.shields.io/badge/REST_APIs-00D9A6?style=flat-square" />
 <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
 <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
 <img src="https://img.shields.io/badge/BOOTSTRAP-7952B3?style=flat-square&logo=bootstrap&logoColor=white" />
@@ -195,11 +195,11 @@ An interactive virtual assistant project designed to respond to user requests an
 ### Networking & Telecom
 
 <p>
-<img src="https://img.shields.io/badge/4G%2F5G_CORE-0D1117?style=flat-square&logoColor=39D353" />
-<img src="https://img.shields.io/badge/5G_CORE_ARCHITECTURE-0D1117?style=flat-square&logoColor=39D353" />
-<img src="https://img.shields.io/badge/3GPP-0D1117?style=flat-square&logoColor=39D353" />
-<img src="https://img.shields.io/badge/SMF-0D1117?style=flat-square&logoColor=39D353" />
-<img src="https://img.shields.io/badge/NETWORK_PROTOCOLS-0D1117?style=flat-square&logoColor=39D353" />
+<img src="https://img.shields.io/badge/4G%2F5G_CORE-00D9A6?style=flat-square" />
+<img src="https://img.shields.io/badge/5G_CORE_ARCHITECTURE-00D9A6?style=flat-square" />
+<img src="https://img.shields.io/badge/3GPP-00D9A6?style=flat-square" />
+<img src="https://img.shields.io/badge/SMF-00D9A6?style=flat-square" />
+<img src="https://img.shields.io/badge/NETWORK_PROTOCOLS-00D9A6?style=flat-square" />
 </p>
 
 ### Databases
@@ -224,8 +224,8 @@ An interactive virtual assistant project designed to respond to user requests an
 ### Generative AI
 
 <p>
-<img src="https://img.shields.io/badge/GENERATIVE_AI-0D1117?style=flat-square&logoColor=39D353" />
-<img src="https://img.shields.io/badge/RAG-0D1117?style=flat-square&logoColor=39D353" />
+<img src="https://img.shields.io/badge/GENERATIVE_AI-00D9A6?style=flat-square" />
+<img src="https://img.shields.io/badge/RAG-00D9A6?style=flat-square" />
 <img src="https://img.shields.io/badge/STREAMLIT-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
 </p>
 
