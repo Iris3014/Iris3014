@@ -122,7 +122,11 @@ A food pairing application focused on suggesting complementary food combinations
 
 `TECH STACK: DETAILS COMING SOON`
 
-`REPOSITORY LINK: COMING SOON`
+<br/>
+
+<a href="https://github.com/Iris3014/Food-Pairing">
+<img src="https://img.shields.io/badge/VIEW_REPOSITORY-0D1117?style=for-the-badge&logo=github&logoColor=39D353" alt="View Food Pairing repository" />
+</a>
 
 ---
 
@@ -132,7 +136,11 @@ An interactive virtual assistant project designed to respond to user requests an
 
 `TECH STACK: DETAILS COMING SOON`
 
-`REPOSITORY LINK: COMING SOON`
+<br/>
+
+<a href="https://github.com/Iris3014/virtual-assistant-using-python">
+<img src="https://img.shields.io/badge/VIEW_REPOSITORY-0D1117?style=for-the-badge&logo=github&logoColor=39D353" alt="View Virtual Assistant repository" />
+</a>
 
 ---
 
@@ -237,13 +245,15 @@ Participated in **Road to DevFest: Fork, Build & Merge**, hosted at Google Anant
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:020B10,50:003B35,100:00D9A6&height=3&section=footer" />
 
-<br/>
+</div>
 
 ```bash
 > echo "Thanks for visiting my profile!"
 > status: Always Learning. Always Building.
 > exit 0
 ```
+
+<div align="center">
 
 <img src="https://img.shields.io/badge/KEEP_BUILDING-0D1117?style=for-the-badge&logo=github&logoColor=39D353" alt="Keep building" />
 
