@@ -260,10 +260,6 @@ Participated in **Road to DevFest: Fork, Build & Merge**, hosted at Google Anant
 <img height="175" alt="Most-used languages in Shruti's public repositories" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Iris3014&layout=compact&hide_border=true&bg_color=000000&title_color=39D353&text_color=C9D1D9" />
 </a>
 
-<br/><br/>
-
-<img width="80%" alt="Shruti's GitHub contribution streak" src="https://streak-stats.demolab.com?user=Iris3014&hide_border=true&background=000000&ring=39D353&fire=00FF88&currStreakLabel=39D353&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" />
-
 </div>
 
 ---
