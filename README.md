@@ -9,8 +9,7 @@
 
 <p align="center"><strong>Software Engineer | Backend Development | 5G Core | Generative AI</strong></p>
 
-<br/><br/>
-
+<p align="center">
 <a href="https://www.linkedin.com/in/shruti-kamble-a01655193/">
 <img src="https://img.shields.io/badge/LINKEDIN-0D1117?style=for-the-badge&logo=linkedin&logoColor=39D353" alt="LinkedIn" />
 </a>
@@ -18,6 +17,7 @@
 <a href="https://github.com/Iris3014">
 <img src="https://img.shields.io/badge/GITHUB-0D1117?style=for-the-badge&logo=github&logoColor=39D353" alt="GitHub" />
 </a>
+</p>
 
 </div>
 
