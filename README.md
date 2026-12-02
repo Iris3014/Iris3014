@@ -20,13 +20,8 @@
 <a href="https://github.com/Iris3014">
 <img src="https://img.shields.io/badge/GITHUB-0D1117?style=for-the-badge&logo=github&logoColor=39D353" />
 </a>
-&nbsp;
-<a href="https://iris3014.github.io/Iris3014/">
-<img src="https://img.shields.io/badge/PORTFOLIO-0D1117?style=for-the-badge&logo=githubpages&logoColor=39D353" alt="Visit the black-and-green portfolio site" />
-</a>
 
 
-<code> > Welcome to my profile! </code>
 </div><!-- ABOUT ME --><code><img src="https://img.shields.io/badge/01-0D1117?style=flat-square&labelColor=0D1117&color=39D353" /> ABOUT ME</code>
 name: Shruti Kamble
 role: Software Engineer
