@@ -10,7 +10,7 @@
 <img
   width="100%"
   alt="Shruti Kamble — Software Engineer, Backend Development, and Generative AI"
-  src="https://capsule-render.vercel.app/api?type=venom&height=240&section=header&text=SHRUTI%20KAMBLE&fontColor=F0F6FC&fontSize=55&fontAlignY=42&desc=SOFTWARE%20ENGINEER%20%7C%20BACKEND%20DEVELOPMENT%20%7C%205G%20CORE%20%7C%20GENERATIVE%20AI&descSize=14&descAlignY=62&animation=fadeIn&color=0:030712,35:071A18,70:064E3B,100:087E69&stroke=34D399&strokeWidth=1"
+  src="https://capsule-render.vercel.app/api?type=rect&height=240&section=header&text=SHRUTI%20KAMBLE&fontColor=F0F6FC&fontSize=50&fontAlignY=42&desc=SOFTWARE%20ENGINEER%20%7C%20BACKEND%20DEVELOPMENT%20%7C%205G%20CORE%20%7C%20GENERATIVE%20AI&descColor=98F5D0&descSize=14&descAlignY=62&animation=fadeIn&color=0:030712,35:071A18,70:064E3B,100:087E69&stroke=34D399&strokeWidth=1"
 />
 
 <br/>
