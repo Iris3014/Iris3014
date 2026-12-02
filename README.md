@@ -10,7 +10,7 @@
 <img
   width="100%"
   alt="Shruti Kamble — Software Engineer, Backend Development, 5G Core, and Generative AI"
-  src="https://capsule-render.vercel.app/api?type=rect&height=240&section=header&text=SHRUTI%20KAMBLE&font=JetBrains+Mono&fontColor=FFFFFF&fontSize=50&fontAlignY=42&desc=SOFTWARE%20ENGINEER%20%7C%20BACKEND%20DEVELOPMENT%20%7C%205G%20CORE%20%7C%20GENERATIVE%20AI&descColor=39D353&descSize=14&descAlignY=62&animation=fadeIn&color=0:000000,45:071A10,100:0D4429&stroke=39D353&strokeWidth=1"
+  src="https://capsule-render.vercel.app/api?type=rect&height=240&section=header&text=SHRUTI%20KAMBLE&font=JetBrains+Mono&fontColor=FFFFFF&fontSize=50&fontAlignY=42&desc=SOFTWARE%20ENGINEER%20%7C%20BACKEND%20DEVELOPMENT%20%7C%205G%20CORE%20%7C%20GENERATIVE%20AI&descColor=FFFFFF&descSize=14&descAlignY=62&animation=fadeIn&color=000000"
 />
 
 <br/><br/>
@@ -216,22 +216,6 @@ Participated in **Road to DevFest: Fork, Build & Merge**, hosted at Google Anant
 - Connected with developers and learned about collaborative development practices.
 
 ---
-
-<!-- GITHUB STATS -->
-
-## GitHub Statistics
-
-<div align="center">
-
-<a href="https://github.com/Iris3014">
-<img width="49%" alt="Shruti's GitHub statistics" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Iris3014&theme=chartreuse_dark" />
-</a>
-
-<a href="https://github.com/Iris3014">
-<img width="49%" alt="Languages used in Shruti's public repositories" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Iris3014&theme=chartreuse_dark" />
-</a>
-
-</div>
 
 ---
 
