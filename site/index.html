@@ -53,6 +53,18 @@
       outline-offset: 4px;
     }
 
+    @keyframes fade-up {
+      from {
+        opacity: 0;
+        transform: translateY(14px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
     .shell {
       width: min(var(--content-width), calc(100% - 40px));
       margin-inline: auto;
@@ -94,6 +106,7 @@
     .nav-links a {
       color: var(--green-muted);
       text-decoration: none;
+      transition: color 160ms ease;
     }
 
     .hero {
@@ -102,6 +115,10 @@
       background:
         radial-gradient(ellipse at 86% 16%, rgba(20, 96, 42, 0.2), transparent 34%),
         var(--bg);
+    }
+
+    .hero .shell {
+      animation: fade-up 700ms ease-out both;
     }
 
     .eyebrow,
@@ -187,10 +204,12 @@
       font-size: 0.9rem;
       font-weight: 700;
       text-decoration: none;
+      transition: background-color 160ms ease, transform 160ms ease;
     }
 
     .button:hover {
       background: #102015;
+      transform: translateY(-2px);
     }
 
     main section {
@@ -228,6 +247,12 @@
       border: 1px solid var(--border);
       border-radius: 8px;
       background: var(--surface);
+      transition: border-color 160ms ease, transform 160ms ease;
+    }
+
+    .card:hover {
+      border-color: #286d37;
+      transform: translateY(-2px);
     }
 
     .card p:last-child,
@@ -306,16 +331,11 @@
       background: var(--bg);
     }
 
-    .contribution-frame img,
-    .streak {
+    .contribution-frame img {
       display: block;
       max-width: 100%;
       height: auto;
       margin-inline: auto;
-    }
-
-    .streak {
-      margin-top: 24px;
     }
 
     .site-footer {
@@ -351,6 +371,13 @@
     @media (prefers-reduced-motion: reduce) {
       html {
         scroll-behavior: auto;
+      }
+
+      *,
+      *::before,
+      *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
       }
     }
   </style>
@@ -453,15 +480,13 @@
             <p class="card-label">02 · Food</p>
             <h3>Food Pairing Application</h3>
             <p>A food pairing application focused on suggesting complementary food combinations and making food discovery more engaging.</p>
-            <p class="code">Tech stack: update with actual project technologies</p>
-            <p class="project-link muted">Repository link not provided</p>
+            <p class="muted">Technology details and repository link coming soon.</p>
           </article>
           <article class="card project-card">
             <p class="card-label">03 · Assistant</p>
             <h3>Virtual Assistant</h3>
             <p>An interactive virtual assistant project designed to respond to user requests and provide assistance through conversational interactions.</p>
-            <p class="code">Tech stack: update with actual project technologies</p>
-            <p class="project-link muted">Repository link not provided</p>
+            <p class="muted">Technology details and repository link coming soon.</p>
           </article>
         </div>
       </div>
@@ -507,7 +532,6 @@
             <img src="https://ghchart.rshah.org/39D353/Iris3014" alt="GitHub contribution calendar for Iris3014">
           </a>
         </div>
-        <img class="streak" src="https://streak-stats.demolab.com?user=Iris3014&hide_border=true&background=000000&ring=39D353&fire=00FF88&currStreakLabel=39D353&sideLabels=39D353&currStreakNum=00FF88&sideNums=39D353&dates=6E7681" alt="GitHub contribution streak">
         <p class="section-copy"><a href="https://github.com/Iris3014" target="_blank" rel="noopener noreferrer">View GitHub repositories and statistics →</a></p>
       </div>
     </section>
