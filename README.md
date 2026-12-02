@@ -5,13 +5,9 @@
 
 <div align="center">
 
-<!-- TERMINAL-INSPIRED HEADER -->
+<h1 align="center">Shruti Kamble</h1>
 
-<img
-  width="100%"
-  alt="Shruti Kamble — Software Engineer, Backend Development, 5G Core, and Generative AI"
-  src="https://capsule-render.vercel.app/api?type=rect&height=240&section=header&text=SHRUTI%20KAMBLE&font=JetBrains+Mono&fontColor=FFFFFF&fontSize=50&fontAlignY=42&desc=SOFTWARE%20ENGINEER%20%7C%20BACKEND%20DEVELOPMENT%20%7C%205G%20CORE%20%7C%20GENERATIVE%20AI&descColor=FFFFFF&descSize=14&descAlignY=62&animation=fadeIn&color=000000"
-/>
+<p align="center"><strong>Software Engineer | Backend Development | 5G Core | Generative AI</strong></p>
 
 <br/><br/>
 
