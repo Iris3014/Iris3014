@@ -7,7 +7,7 @@
 
 <h1 align="center">Shruti Kamble</h1>
 
-<p align="center"><strong>Software Engineer | Backend Development | 5G Core | Generative AI</strong></p>
+<p align="center"><strong>Software Engineer</strong></p>
 
 <p align="center">
 <a href="https://www.linkedin.com/in/shruti-kamble-a01655193/">
