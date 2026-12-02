@@ -5,22 +5,29 @@
 
 <div align="center">
 
-<!-- NEON HEADER -->
+<!-- TERMINAL-INSPIRED HEADER -->
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=240&color=0:020B10,35:003B35,70:00C98D,100:00F5C8&text=SHRUTI%20KAMBLE&fontColor=FFFFFF&fontSize=55&fontAlignY=42&desc=SOFTWARE%20ENGINEER%20%7C%20BACKEND%20DEVELOPMENT%20%7C%20GENERATIVE%20AI&descSize=14&descAlignY=62&animation=fadeIn&stroke=00F5C8&strokeWidth=1" />
+<img
+  width="100%"
+  alt="Shruti Kamble — Software Engineer, Backend Development, 5G Core, and Generative AI"
+  src="https://capsule-render.vercel.app/api?type=rect&height=240&section=header&text=SHRUTI%20KAMBLE&font=JetBrains+Mono&fontColor=FFFFFF&fontSize=50&fontAlignY=42&desc=SOFTWARE%20ENGINEER%20%7C%20BACKEND%20DEVELOPMENT%20%7C%205G%20CORE%20%7C%20GENERATIVE%20AI&descColor=39D353&descSize=14&descAlignY=62&animation=fadeIn&color=0:000000,45:071A10,100:0D4429&stroke=39D353&strokeWidth=1"
+/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=3000&pause=900&color=00F5C8&center=true&vCenter=true&width=750&lines=%3E+Building+better+systems+with+code;%3E+Exploring+Backend+%26+5G+Technologies;%3E+Turning+ideas+into+working+solutions;%3E+Always+Learning.+Always+Building." />
+<img
+  alt="Building better systems with code; exploring backend and 5G technologies; turning ideas into working solutions; always learning and building."
+  src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=3000&pause=900&color=39D353&background=000000&center=true&vCenter=true&width=750&lines=%3E+Building+better+systems+with+code;%3E+Exploring+Backend+%26+5G+Technologies;%3E+Turning+ideas+into+working+solutions;%3E+Always+Learning.+Always+Building."
+/>
 
 <br/><br/>
 
 <a href="https://www.linkedin.com/in/shruti-kamble-a01655193/">
-<img src="https://img.shields.io/badge/LINKEDIN-00D9A6?style=for-the-badge&logo=linkedin&logoColor=black" />
+<img src="https://img.shields.io/badge/LINKEDIN-0D1117?style=for-the-badge&logo=linkedin&logoColor=39D353" alt="LinkedIn" />
 </a>
 &nbsp;
 <a href="https://github.com/Iris3014">
-<img src="https://img.shields.io/badge/GITHUB-00D9A6?style=for-the-badge&logo=github&logoColor=black" />
+<img src="https://img.shields.io/badge/GITHUB-0D1117?style=for-the-badge&logo=github&logoColor=39D353" alt="GitHub" />
 </a>
 
 <br/><br/>
@@ -136,13 +143,11 @@ An AI-powered assessment recommendation application that helps users identify re
 
 A food pairing application focused on suggesting complementary food combinations and making food discovery more engaging.
 
-`TECH STACK: UPDATE WITH ACTUAL PROJECT TECHNOLOGIES`
+`TECH STACK: DETAILS COMING SOON`
 
 <br/>
 
-<a href="ADD_YOUR_FOOD_PAIRING_REPOSITORY_LINK">
-<img src="https://img.shields.io/badge/VIEW_REPOSITORY-00D9A6?style=for-the-badge&logo=github&logoColor=black" />
-</a>
+`REPOSITORY LINK: COMING SOON`
 
 </td>
 </tr>
@@ -154,13 +159,11 @@ A food pairing application focused on suggesting complementary food combinations
 
 An interactive virtual assistant project designed to respond to user requests and provide assistance through conversational interactions.
 
-`TECH STACK: UPDATE WITH ACTUAL PROJECT TECHNOLOGIES`
+`TECH STACK: DETAILS COMING SOON`
 
 <br/>
 
-<a href="ADD_YOUR_VIRTUAL_ASSISTANT_REPOSITORY_LINK">
-<img src="https://img.shields.io/badge/VIEW_REPOSITORY-00D9A6?style=for-the-badge&logo=github&logoColor=black" />
-</a>
+`REPOSITORY LINK: COMING SOON`
 
 </td>
 </tr>
@@ -252,16 +255,16 @@ Participated in **Road to DevFest: Fork, Build & Merge**, hosted at Google Anant
 <div align="center">
 
 <a href="https://github.com/Iris3014">
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=Iris3014&show_icons=true&hide_border=true&bg_color=020B10&title_color=00F5C8&icon_color=00F5C8&text_color=C9D1D9&rank_icon=github" />
+<img height="175" alt="Shruti's GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=Iris3014&show_icons=true&hide_border=true&bg_color=000000&title_color=39D353&icon_color=00FF88&text_color=C9D1D9&rank_icon=github" />
 </a>
 
 <a href="https://github.com/Iris3014">
-<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Iris3014&layout=compact&hide_border=true&bg_color=020B10&title_color=00F5C8&text_color=C9D1D9" />
+<img height="175" alt="Most-used languages in Shruti's public repositories" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Iris3014&layout=compact&hide_border=true&bg_color=000000&title_color=39D353&text_color=C9D1D9" />
 </a>
 
 <br/><br/>
 
-<img width="80%" src="https://streak-stats.demolab.com?user=Iris3014&hide_border=true&background=020B10&ring=00F5C8&fire=00D9A6&currStreakLabel=00F5C8&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" />
+<img width="80%" alt="Shruti's GitHub contribution streak" src="https://streak-stats.demolab.com?user=Iris3014&hide_border=true&background=000000&ring=39D353&fire=00FF88&currStreakLabel=39D353&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" />
 
 </div>
 
@@ -273,7 +276,11 @@ Participated in **Road to DevFest: Fork, Build & Merge**, hosted at Google Anant
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Iris3014&bg_color=020B10&color=C9D1D9&line=00F5C8&point=FFFFFF&area=true&area_color=003B35&hide_border=true&custom_title=Contribution%20Activity" />
+<a href="https://github.com/Iris3014">
+  <img width="100%" alt="GitHub contribution calendar for Iris3014; select to view the profile" src="https://ghchart.rshah.org/39D353/Iris3014" />
+</a>
+<br/>
+<a href="https://github.com/Iris3014">View my GitHub profile and contributions →</a>
 
 </div>
 
@@ -293,7 +300,7 @@ Participated in **Road to DevFest: Fork, Build & Merge**, hosted at Google Anant
 > exit 0
 ```
 
-<img src="https://img.shields.io/badge/KEEP_BUILDING-00F5C8?style=for-the-badge&logo=github&logoColor=black" />
+<img src="https://img.shields.io/badge/KEEP_BUILDING-0D1117?style=for-the-badge&logo=github&logoColor=39D353" alt="Keep building" />
 
 <br/><br/>
 
