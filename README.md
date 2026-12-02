@@ -1,9 +1,9 @@
 <!-- ========================================================= -->
 <!--                 SHRUTI KAMBLE | DEVELOPER                 -->
-<!-- ========================================================= --><div align="center"><!-- Terminal-inspired dark profile header --><img
+<!-- ========================================================= --><div align="center"><!-- TERMINAL-INSPIRED HEADER --><img
   width="100%"
-  alt="Shruti Kamble — Software Engineer, Backend Development, and Generative AI"
-  src="https://capsule-render.vercel.app/api?type=rect&height=240&section=header&text=SHRUTI%20KAMBLE&fontColor=F0F6FC&fontSize=50&fontAlignY=42&desc=SOFTWARE%20ENGINEER%20%7C%20BACKEND%20DEVELOPMENT%20%7C%205G%20CORE%20%7C%20GENERATIVE%20AI&descColor=98F5D0&descSize=14&descAlignY=62&animation=fadeIn&color=0:030712,35:071A18,70:064E3B,100:087E69&stroke=34D399&strokeWidth=1"
+  alt="Shruti Kamble — Software Engineer, Backend Development, 5G Core, and Generative AI"
+  src="https://capsule-render.vercel.app/api?type=rect&height=240&section=header&text=SHRUTI%20KAMBLE&font=JetBrains+Mono&fontColor=FFFFFF&fontSize=50&fontAlignY=42&desc=SOFTWARE%20ENGINEER%20%7C%20BACKEND%20DEVELOPMENT%20%7C%205G%20CORE%20%7C%20GENERATIVE%20AI&descColor=39D353&descSize=14&descAlignY=62&animation=fadeIn&color=0:000000,45:071A10,100:0D4429&stroke=39D353&strokeWidth=1"
 />
 
 <img
@@ -14,20 +14,15 @@
 
 
 <a href="https://www.linkedin.com/in/shruti-kamble-a01655193/">
-<img src="https://img.shields.io/badge/LINKEDIN-0D1117?style=for-the-badge&logo=linkedin&logoColor=39D353" />
+<img src="https://img.shields.io/badge/LINKEDIN-0D1117?style=for-the-badge&logo=linkedin&logoColor=39D353" alt="LinkedIn" />
 </a>
 &nbsp;
 <a href="https://github.com/Iris3014">
-<img src="https://img.shields.io/badge/GITHUB-0D1117?style=for-the-badge&logo=github&logoColor=39D353" />
-</a>
-&nbsp;
-<a href="https://iris3014.github.io/Iris3014/">
-<img src="https://img.shields.io/badge/PORTFOLIO-0D1117?style=for-the-badge&logo=githubpages&logoColor=39D353" alt="Visit the black-and-green portfolio site" />
+<img src="https://img.shields.io/badge/GITHUB-0D1117?style=for-the-badge&logo=github&logoColor=39D353" alt="GitHub" />
 </a>
 
 
-<code> > Welcome to my profile! </code>
-</div><!-- ABOUT ME --><code><img src="https://img.shields.io/badge/01-1F883D?style=flat-square" /> ABOUT ME</code>
+</div><!-- ABOUT ME --><code><img src="https://img.shields.io/badge/01-00D9A6?style=flat-square" /> ABOUT ME</code>
 name: Shruti Kamble
 role: Software Engineer
 
@@ -55,7 +50,7 @@ My professional experience includes working in the 4G/5G Core networking domain,
 I enjoy understanding how systems work behind the scenes and translating technical concepts into maintainable software.
 
 I'm also exploring Generative AI, RAG, and AI-powered applications.
-<!-- PROFESSIONAL EXPERIENCE --><code><img src="https://img.shields.io/badge/02-1F883D?style=flat-square" /> PROFESSIONAL EXPERIENCE</code>
+<!-- PROFESSIONAL EXPERIENCE --><code><img src="https://img.shields.io/badge/02-00D9A6?style=flat-square" /> PROFESSIONAL EXPERIENCE</code>
 Software Engineer Trainee | Cisco
 <code>OCT 2025 — OCT 2026</code>   BANGALORE, INDIA
 
@@ -69,15 +64,15 @@ Worked with the Infrastructure Engineering team in the 4G/5G Core networking dom
 - Contributed to code enhancements and development tasks within the existing software codebase.
 TECHNOLOGIES
 <p>
-<img src="https://img.shields.io/badge/GOLANG-0D1117?style=flat-square&logo=go&logoColor=39D353" />
-<img src="https://img.shields.io/badge/4G%2F5G_CORE-1F883D?style=flat-square&logoColor=white" />
-<img src="https://img.shields.io/badge/SMF-1F883D?style=flat-square" />
-<img src="https://img.shields.io/badge/3GPP-1F883D?style=flat-square" />
-<img src="https://img.shields.io/badge/REST_APIs-1F883D?style=flat-square" />
-<img src="https://img.shields.io/badge/KUBERNETES-0D1117?style=flat-square&logo=kubernetes&logoColor=39D353" />
-<img src="https://img.shields.io/badge/GIT-0D1117?style=flat-square&logo=git&logoColor=39D353" />
-<img src="https://img.shields.io/badge/LINUX-0D1117?style=flat-square&logo=linux&logoColor=39D353" />
-</p><!-- FEATURED PROJECTS --><code><img src="https://img.shields.io/badge/03-1F883D?style=flat-square" /> FEATURED PROJECTS</code>
+<img src="https://img.shields.io/badge/GOLANG-00ADD8?style=flat-square&logo=go&logoColor=white" />
+<img src="https://img.shields.io/badge/4G%2F5G_CORE-00D9A6?style=flat-square&logoColor=black" />
+<img src="https://img.shields.io/badge/SMF-00D9A6?style=flat-square" />
+<img src="https://img.shields.io/badge/3GPP-00D9A6?style=flat-square" />
+<img src="https://img.shields.io/badge/REST_APIs-00D9A6?style=flat-square" />
+<img src="https://img.shields.io/badge/KUBERNETES-326CE5?style=flat-square&logo=kubernetes&logoColor=white" />
+<img src="https://img.shields.io/badge/GIT-F05032?style=flat-square&logo=git&logoColor=white" />
+<img src="https://img.shields.io/badge/LINUX-FCC624?style=flat-square&logo=linux&logoColor=black" />
+</p><!-- FEATURED PROJECTS --><code><img src="https://img.shields.io/badge/03-00D9A6?style=flat-square" /> FEATURED PROJECTS</code>
 <table>
 <tr>
 <td width="100%">01. SHL GenAI Assessment Recommendation Tool
@@ -89,90 +84,86 @@ An AI-powered assessment recommendation application that helps users identify re
 PYTHON STREAMLIT RAG GENERATIVE AI
 
 <a href="https://github.com/Iris3014/SHL-GenAI-Assessment-Recommendation-Tool">
-<img src="https://img.shields.io/badge/VIEW_REPOSITORY-0D1117?style=for-the-badge&logo=github&logoColor=39D353" />
+<img src="https://img.shields.io/badge/VIEW_REPOSITORY-00D9A6?style=for-the-badge&logo=github&logoColor=black" />
 </a></td>
 </tr><tr>
 <td width="100%">02. Food Pairing Application
 A food pairing application focused on suggesting complementary food combinations and making food discovery more engaging.
 
-TECH STACK: UPDATE WITH ACTUAL PROJECT TECHNOLOGIES
+TECH STACK: DETAILS COMING SOON
 
-<a href="ADD_YOUR_FOOD_PAIRING_REPOSITORY_LINK">
-<img src="https://img.shields.io/badge/VIEW_REPOSITORY-0D1117?style=for-the-badge&logo=github&logoColor=39D353" />
-</a></td>
+REPOSITORY LINK: COMING SOON
+</td>
 </tr><tr>
 <td width="100%">03. Virtual Assistant
 An interactive virtual assistant project designed to respond to user requests and provide assistance through conversational interactions.
 
-TECH STACK: UPDATE WITH ACTUAL PROJECT TECHNOLOGIES
+TECH STACK: DETAILS COMING SOON
 
-<a href="ADD_YOUR_VIRTUAL_ASSISTANT_REPOSITORY_LINK">
-<img src="https://img.shields.io/badge/VIEW_REPOSITORY-0D1117?style=for-the-badge&logo=github&logoColor=39D353" />
-</a></td>
+REPOSITORY LINK: COMING SOON
+</td>
 </tr>
-</table><!-- TECHNICAL SKILLS --><code><img src="https://img.shields.io/badge/04-1F883D?style=flat-square" /> TECHNICAL SKILLS</code>
+</table><!-- TECHNICAL SKILLS --><code><img src="https://img.shields.io/badge/04-00D9A6?style=flat-square" /> TECHNICAL SKILLS</code>
 Programming Languages
 <p>
-<img src="https://img.shields.io/badge/GO-0D1117?style=for-the-badge&logo=go&logoColor=39D353" />
-<img src="https://img.shields.io/badge/PYTHON-0D1117?style=for-the-badge&logo=python&logoColor=39D353" />
-<img src="https://img.shields.io/badge/JAVA-0D1117?style=for-the-badge&logo=openjdk&logoColor=39D353" />
-<img src="https://img.shields.io/badge/C-0D1117?style=for-the-badge&logo=c&logoColor=39D353" />
-<img src="https://img.shields.io/badge/C%2B%2B-0D1117?style=for-the-badge&logo=cplusplus&logoColor=39D353" />
+<img src="https://img.shields.io/badge/GO-00ADD8?style=for-the-badge&logo=go&logoColor=white" />
+<img src="https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/JAVA-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+<img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />
+<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
 </p>Backend & Web Development
 <p>
-<img src="https://img.shields.io/badge/REST_APIs-1F883D?style=flat-square" />
-<img src="https://img.shields.io/badge/HTML5-0D1117?style=flat-square&logo=html5&logoColor=39D353" />
-<img src="https://img.shields.io/badge/CSS3-0D1117?style=flat-square&logo=css3&logoColor=39D353" />
-<img src="https://img.shields.io/badge/BOOTSTRAP-0D1117?style=flat-square&logo=bootstrap&logoColor=39D353" />
+<img src="https://img.shields.io/badge/REST_APIs-00D9A6?style=flat-square" />
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
+<img src="https://img.shields.io/badge/BOOTSTRAP-7952B3?style=flat-square&logo=bootstrap&logoColor=white" />
 </p>Networking & Telecom
 <p>
-<img src="https://img.shields.io/badge/4G%2F5G_CORE-1F883D?style=flat-square" />
-<img src="https://img.shields.io/badge/5G_CORE_ARCHITECTURE-1F883D?style=flat-square" />
-<img src="https://img.shields.io/badge/3GPP-1F883D?style=flat-square" />
-<img src="https://img.shields.io/badge/SMF-1F883D?style=flat-square" />
-<img src="https://img.shields.io/badge/NETWORK_PROTOCOLS-1F883D?style=flat-square" />
+<img src="https://img.shields.io/badge/4G%2F5G_CORE-00D9A6?style=flat-square" />
+<img src="https://img.shields.io/badge/5G_CORE_ARCHITECTURE-00D9A6?style=flat-square" />
+<img src="https://img.shields.io/badge/3GPP-00D9A6?style=flat-square" />
+<img src="https://img.shields.io/badge/SMF-00D9A6?style=flat-square" />
+<img src="https://img.shields.io/badge/NETWORK_PROTOCOLS-00D9A6?style=flat-square" />
 </p>Databases
 <p>
-<img src="https://img.shields.io/badge/MYSQL-0D1117?style=flat-square&logo=mysql&logoColor=39D353" />
-<img src="https://img.shields.io/badge/MONGODB-0D1117?style=flat-square&logo=mongodb&logoColor=39D353" />
+<img src="https://img.shields.io/badge/MYSQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+<img src="https://img.shields.io/badge/MONGODB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
 </p>Tools & Platforms
 <p>
-<img src="https://img.shields.io/badge/GIT-0D1117?style=flat-square&logo=git&logoColor=39D353" />
-<img src="https://img.shields.io/badge/GITHUB-0D1117?style=flat-square&logo=github&logoColor=39D353" />
-<img src="https://img.shields.io/badge/DOCKER-0D1117?style=flat-square&logo=docker&logoColor=39D353" />
-<img src="https://img.shields.io/badge/KUBERNETES-0D1117?style=flat-square&logo=kubernetes&logoColor=39D353" />
-<img src="https://img.shields.io/badge/JENKINS-0D1117?style=flat-square&logo=jenkins&logoColor=39D353" />
-<img src="https://img.shields.io/badge/LINUX-0D1117?style=flat-square&logo=linux&logoColor=39D353" />
-<img src="https://img.shields.io/badge/WIRESHARK-0D1117?style=flat-square&logo=wireshark&logoColor=39D353" />
+<img src="https://img.shields.io/badge/GIT-F05032?style=flat-square&logo=git&logoColor=white" />
+<img src="https://img.shields.io/badge/GITHUB-181717?style=flat-square&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/DOCKER-2496ED?style=flat-square&logo=docker&logoColor=white" />
+<img src="https://img.shields.io/badge/KUBERNETES-326CE5?style=flat-square&logo=kubernetes&logoColor=white" />
+<img src="https://img.shields.io/badge/JENKINS-D24939?style=flat-square&logo=jenkins&logoColor=white" />
+<img src="https://img.shields.io/badge/LINUX-FCC624?style=flat-square&logo=linux&logoColor=black" />
+<img src="https://img.shields.io/badge/WIRESHARK-1679A7?style=flat-square&logo=wireshark&logoColor=white" />
 </p>Generative AI
 <p>
-<img src="https://img.shields.io/badge/GENERATIVE_AI-1F883D?style=flat-square" />
-<img src="https://img.shields.io/badge/RAG-1F883D?style=flat-square" />
-<img src="https://img.shields.io/badge/STREAMLIT-0D1117?style=flat-square&logo=streamlit&logoColor=39D353" />
-</p><!-- DEVELOPER COMMUNITY --><code><img src="https://img.shields.io/badge/05-1F883D?style=flat-square" /> DEVELOPER COMMUNITY & OPEN SOURCE</code>
+<img src="https://img.shields.io/badge/GENERATIVE_AI-00D9A6?style=flat-square" />
+<img src="https://img.shields.io/badge/RAG-00D9A6?style=flat-square" />
+<img src="https://img.shields.io/badge/STREAMLIT-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
+</p><!-- DEVELOPER COMMUNITY --><code><img src="https://img.shields.io/badge/05-00D9A6?style=flat-square" /> DEVELOPER COMMUNITY & OPEN SOURCE</code>
 GDG Cloud Bengaluru
 Participated in Road to DevFest: Fork, Build & Merge, hosted at Google Ananta, Bengaluru.
 - Explored open-source contribution workflows.
 - Engaged with the gdgcblr/open-source-agents repository.
 - Explored the AgentGuard project.
 - Connected with developers and learned about collaborative development practices.
-<!-- GITHUB STATS --><code><img src="https://img.shields.io/badge/06-1F883D?style=flat-square" /> GITHUB STATISTICS</code>
+<!-- GITHUB STATS --><code><img src="https://img.shields.io/badge/06-00D9A6?style=flat-square" /> GITHUB STATISTICS</code>
 <div align="center"><a href="https://github.com/Iris3014">
-<img height="175" alt="Shruti's GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=Iris3014&show_icons=true&hide_border=true&bg_color=000000&title_color=39D353&icon_color=00FF88&text_color=39D353&rank_icon=github" />
+<img height="175" alt="Shruti's GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=Iris3014&show_icons=true&hide_border=true&bg_color=000000&title_color=39D353&icon_color=00FF88&text_color=C9D1D9&rank_icon=github" />
 </a><a href="https://github.com/Iris3014">
-<img height="175" alt="Most-used languages in Shruti's public repositories" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Iris3014&layout=compact&hide_border=true&bg_color=000000&title_color=39D353&text_color=39D353" />
-</a>
-
-
-<img width="80%" alt="Shruti's GitHub contribution streak" src="https://streak-stats.demolab.com?user=Iris3014&hide_border=true&background=000000&ring=39D353&fire=00FF88&currStreakLabel=39D353&sideLabels=39D353&currStreakNum=00FF88&sideNums=39D353&dates=6E7681" /></div><!-- CONTRIBUTION ACTIVITY --><code><img src="https://img.shields.io/badge/07-1F883D?style=flat-square" /> CONTRIBUTION ACTIVITY</code>
+<img height="175" alt="Most-used languages in Shruti's public repositories" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Iris3014&layout=compact&hide_border=true&bg_color=000000&title_color=39D353&text_color=C9D1D9" />
+</a></div><!-- CONTRIBUTION ACTIVITY --><code><img src="https://img.shields.io/badge/07-00D9A6?style=flat-square" /> CONTRIBUTION ACTIVITY</code>
 <div align="center"><a href="https://github.com/Iris3014">
   <img width="100%" alt="GitHub contribution calendar for Iris3014; select to view the profile" src="https://ghchart.rshah.org/39D353/Iris3014" />
-</a><a href="https://github.com/Iris3014">View my GitHub profile and contributions →</a>
-</div><!-- FOOTER --><div align="center"><img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:0D4429,100:39D353&height=3&section=footer" />
+</a>
+<br/>
+<a href="https://github.com/Iris3014">View my GitHub profile and contributions →</a></div><!-- FOOTER --><div align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:020B10,50:003B35,100:00D9A6&height=3&section=footer" />
 > echo "Thanks for visiting my profile!"
 > status: Always Learning. Always Building.
 > exit 0
-<img src="https://img.shields.io/badge/KEEP_BUILDING-0D1117?style=for-the-badge&logo=github&logoColor=39D353" />
+<img src="https://img.shields.io/badge/KEEP_BUILDING-0D1117?style=for-the-badge&logo=github&logoColor=39D353" alt="Keep building" />
 
 
 <code>Designed with curiosity. Built with code.</code>
