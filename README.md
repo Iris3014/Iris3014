@@ -5,23 +5,13 @@
 
 <div align="center">
 
-<!-- Theme-aware profile header -->
+<!-- Terminal-inspired dark profile header -->
 
-<picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://capsule-render.vercel.app/api?type=waving&height=240&section=header&text=SHRUTI%20KAMBLE&fontColor=FFFFFF&fontSize=55&fontAlignY=42&desc=SOFTWARE%20ENGINEER%20%7C%20BACKEND%20DEVELOPMENT%20%7C%20GENERATIVE%20AI&descSize=14&descAlignY=62&animation=fadeIn&color=0:0D1117,35:161B22,70:1F6FEB,100:238636"
-  />
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="https://capsule-render.vercel.app/api?type=waving&height=240&section=header&text=SHRUTI%20KAMBLE&fontColor=FFFFFF&fontSize=55&fontAlignY=42&desc=SOFTWARE%20ENGINEER%20%7C%20BACKEND%20DEVELOPMENT%20%7C%20GENERATIVE%20AI&descSize=14&descAlignY=62&animation=fadeIn&color=0:0969DA,35:8250DF,70:BF3989,100:9A6700"
-  />
-  <img
-    width="100%"
-    alt="Shruti Kamble — Software Engineer, Backend Development, and Generative AI"
-    src="https://capsule-render.vercel.app/api?type=waving&height=240&section=header&text=SHRUTI%20KAMBLE&fontColor=FFFFFF&fontSize=55&fontAlignY=42&desc=SOFTWARE%20ENGINEER%20%7C%20BACKEND%20DEVELOPMENT%20%7C%20GENERATIVE%20AI&descSize=14&descAlignY=62&animation=fadeIn&color=0:0969DA,35:8250DF,70:BF3989,100:9A6700"
-  />
-</picture>
+<img
+  width="100%"
+  alt="Shruti Kamble — Software Engineer, Backend Development, and Generative AI"
+  src="https://capsule-render.vercel.app/api?type=venom&height=240&section=header&text=SHRUTI%20KAMBLE&fontColor=F0F6FC&fontSize=55&fontAlignY=42&desc=SOFTWARE%20ENGINEER%20%7C%20BACKEND%20DEVELOPMENT%20%7C%205G%20CORE%20%7C%20GENERATIVE%20AI&descSize=14&descAlignY=62&animation=fadeIn&color=0:030712,35:071A18,70:064E3B,100:087E69&stroke=34D399&strokeWidth=1"
+/>
 
 <br/>
 
